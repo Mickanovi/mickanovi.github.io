@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historia wersji – Sternik - symulator FPV</title>
+  <meta name="description" content="Historia zmian i ewolucja aplikacji Sternik - symulator FPV od wersji 1.0 do 4.0.">
+  <style>
+    :root {
+      --bg: #071426;
+      --card: #112240;
+      --border: #1e3a5f;
+      --cyan: #29b6f6;
+      --gold: #ffca28;
+      --green: #66bb6a;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #071426 0%, #0a192f 55%, #0e2b48 100%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 36px 18px;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid rgba(41, 182, 246, 0.35);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    h1 { color: var(--cyan); font-size: 1.65rem; }
+    .sub { color: var(--muted); font-size: 0.92rem; margin-top: 2px; }
+    .btn-back {
+      text-decoration: none;
+      background: var(--cyan);
+      color: #071426;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+    }
+    .timeline {
+      position: relative;
+      padding-left: 26px;
+      border-left: 2px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .release {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+    .release.latest {
+      border-color: rgba(255, 202, 40, 0.55);
+    }
+    .release::before {
+      content: "";
+      position: absolute;
+      left: -34px;
+      top: 24px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--cyan);
+      border: 3px solid #071426;
+    }
+    .release.latest::before {
+      background: var(--gold);
+    }
+    .rel-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .ver {
+      background: #0a192f;
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+    .release.latest .ver {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    .date { color: var(--muted); font-size: 0.86rem; }
+    .rel-title {
+      color: #ffffff;
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    ul { padding-left: 20px; }
+    li { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 6px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Historia wersji – Sternik - symulator FPV</h1>
+        <p class="sub">Ewolucja aplikacji od pierwszego prototypu do pełnego wydania szkoleniowego</p>
+      </div>
+      <a class="btn-back" href="index.html">&larr; Strona główna</a>
+    </header>
+
+    <div class="timeline">
+      <article class="release latest">
+        <div class="rel-head">
+          <span class="ver">Wersja 4.0</span>
+          <span class="date">Grudzień 2026 • Aktualna</span>
+        </div>
+        <h2 class="rel-title">Nowa grafika 2.5D, bieg wsteczny, rytmy świateł i 168 sytuacji</h2>
+        <ul>
+          <li><strong>Rozbudowa bazy do 168 sytuacji, 84 znaków wektorowych i 92 haseł w Kompendium</strong> – dodano sygnalizację specjalną statków (niebieskie stożki/światła towarów niebezpiecznych § 3.14, ograniczoną i utraconą zdolność manewrową § 3.18 / § 3.34, zestawy holowane § 3.09, statki szybkie &gt; 40 km/h, jacht na silniku z czarnym stożkiem) oraz maszt ostrzeżeń burzowych na jeziorach (40 / 90 błysków/min).</li>
+          <li><strong>Nawigacja z pławami kardynalnymi na wodzie (N, E, S, W)</strong> – w dzień z czytelnymi pasami i stożkami, a w nocy z animowanym w czasie rzeczywistym rytmem białych świateł (<code>Q</code>, <code>Q(3)</code>, <code>Q(6)+LFl</code>, <code>Q(9)</code>) powiązanym z kursem na <strong>obrotowym kompasie na dziobie</strong>.</li>
+          <li><strong>Nowy kokpit i fizyka:</strong> manetka 5-biegowa z biegiem <strong>WSTECZ (-5 km/h)</strong> oraz pełny zestaw 5 sygnałów dźwiękowych z Załącznika nr 6 (<code>•</code>, <code>••</code>, <code>•••</code>, <code>—</code>, <code>•••••</code> Alarm), a także sytuacje wyprzedzania z sygnalizacją i cofania.</li>
+          <li><strong>Nowy silnik graficzny 2.5D:</strong> segmentowana rzeka z prawdziwymi zakrętami, chmury, refleksy światła na falach, trzciny, zróżnicowane drzewa i wzgórza na horyzoncie, kanciaste skały granitowe, realistyczne pomosty z łodziami, wywrócony kajak 3D, mosty kratownicowe z cieniem oraz snop szperacza w nocy.</li>
+          <li><strong>Wyszukiwarka haseł</strong> (odporna na brak polskich znaków) zarówno dla listy 168 sytuacji, jak i 92 haseł Kompendium.</li>
+        </ul>
+      </article>
+
+      <article class="release">
+        <div class="rel-head">
+          <span class="ver">Wersja 3.0</span>
+          <span class="date">Listopad 2026</span>
+        </div>
+        <h2 class="rel-title">128 losowych sytuacji, znaki kardynalne i zakładka „Od autora”</h2>
+        <ul>
+          <li><strong>Parametryczny silnik scenariuszy i wzrost do 128 sytuacji:</strong> dodano żeglugę w gęstej mgle, 4 warianty świateł nocnych, krzyże św. Jerzego i św. Andrzeja, znaki przebiegu szlaku przy brzegu oraz rozwidlenia z zakazami (A.12–A.20).</li>
+          <li><strong>Losowa kolejność rejsów:</strong> tryb szkoleniowy i egzaminacyjny (losowe 20 sytuacji) oraz Pełny Maraton ze wszystkich dostępnych scenariuszy.</li>
+          <li><strong>Znaki kardynalne (N, E, S, W)</strong> w Kompendium (81 haseł) i w Quizie.</li>
+          <li><strong>Zakładka „Od autora”</strong> z kontaktem, informacjami od twórcy i odnośnikiem do autorskiej szanty na YouTube, a także przyjęcie oficjalnej nazwy <em>Sternik - symulator FPV</em> (z podpisem ikony <em>Sternik FPV</em>).</li>
+        </ul>
+      </article>
+
+      <article class="release">
+        <div class="rel-head">
+          <span class="ver">Wersja 2.0</span>
+          <span class="date">Listopad 2026</span>
+        </div>
+        <h2 class="rel-title">Quiz wiedzy, śluzowanie, rejs w dół rzeki i własna ikona</h2>
+        <ul>
+          <li><strong>Rozszerzenie do 20 sytuacji nawigacyjnych:</strong> dodano pływanie <em>w dół rzeki</em> (odwrócenie stron pław), rozgałęzienia szlaku, zatrzymanie przed znakiem <code>B.5</code> i światłami śluzy, wyjście statku z portu oraz pierwszą sytuację nocną.</li>
+          <li><strong>Nowy moduł: Quiz Znaków i Przepisów</strong> oraz rozbudowa katalogu do 28 wektorowych znaków z filtrami kategorii w Kompendium.</li>
+          <li><strong>Poprawa proporcji i ergonomii:</strong> smuklejszy dziób łodzi, wyraźnie powiększone znaki na brzegach, przewijane karty uzasadnień prawnych, ekran powitalny oraz wektorowa ikona aplikacji.</li>
+        </ul>
+      </article>
+
+      <article class="release">
+        <div class="rel-head">
+          <span class="ver">Wersja 1.0</span>
+          <span class="date">Listopad 2026</span>
+        </div>
+        <h2 class="rel-title">Pierwsza wersja symulatora FPV</h2>
+        <ul>
+          <li><strong>Widok z pierwszej perspektywy (FPV):</strong> dziób łodzi motorowej na pierwszym planie, 4-biegowa manetka, sterowanie burtowe, syntezator sygnałów dźwiękowych (<code>•</code>, <code>••</code>, <code>—</code>) oraz akcja ratunkowa <code>KOŁO / POMOC</code>.</li>
+          <li><strong>12 bazowych scenariuszy</strong> opartych na Ustawie z 21.12.2000 r. o żegludze śródlądowej oraz Rozporządzeniu MI z 28.04.2003 r. (pławy, pierwszeństwo statków i żaglówek, znaki A.9, A.1/D.1a/A.10, B.7, B.6/A.4, prom na uwięzi, pogłębiarka, ratownictwo art. 53).</li>
+          <li><strong>Tryb szkoleniowy, egzaminacyjny i pierwsze Kompendium</strong> działające w 100% offline.</li>
+        </ul>
+      </article>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Michał P. Dudek – Sternik - symulator FPV</p>
+      <p style="margin-top: 6px;">
+        <a href="index.html">Strona główna</a> &nbsp;•&nbsp;
+        <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
