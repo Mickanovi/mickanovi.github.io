@@ -10,3 +10,10 @@ Tworzę hobbystycznie edukacyjne aplikacje mobilne na system Android w języku K
 
 #### 📬 Kontakt
 - E-mail: mickanovi@wp.pl
+#### 📈 Ewolucja projektu (Historia wersji)
+- **v4.0 (12.2026)** – **168 sytuacji**, **84 znaki wektorowe**, **92 hasła w Kompendium**: nowa grafika 2.5D (zakręty rzeki, skały, pomosty z łodziami, kompas i szperacz), bieg `WSTECZ -5`, 5 sygnałów dźwiękowych, pławy kardynalne na wodzie z nocnym rytmem błysków (`Q`, `Q(3)`, `Q(6)+LFl`, `Q(9)`), niebieskie stożki/światła statków, ostrzeżenia burzowe (40/90 bł./min) oraz wyszukiwarka haseł.
+- **v3.0 (11.2026)** – **128 losowych sytuacji**, znaki kardynalne N/E/S/W w Kompendium i Quizie, Pełny Maraton, mgła i żegluga nocna, zakładka *„Od autora”*, nazwa *Sternik - symulator FPV*.
+- **v2.0 (11.2026)** – **20 sytuacji** (rejs w dół rzeki, śluzy, rozgałęzienia), **28 znaków**, Quiz wiedzy, ekran powitalny i własna ikona aplikacji.
+- **v1.0 (11.2026)** – Pierwszy prototyp FPV z dziobu łodzi, **12 sytuacji** z polskich przepisów śródlądowych, syntezator syreny i tryb egzaminacyjny.
+
+📜 Pełna oś czasu zmian: https://mickanovi.github.io/historia-wersji.html
