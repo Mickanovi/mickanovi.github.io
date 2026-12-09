@@ -9,7 +9,7 @@ Tworzę hobbystycznie edukacyjne aplikacje mobilne na system Android w języku K
   🔒 Polityka prywatności: https://mickanovi.github.io/polityka-prywatnosci.html
 
 #### 📬 Kontakt
-- E-mail: mickanovi@wp.pl
+- E-mail: sternikfpv@gmail.com
 #### 📈 Ewolucja projektu (Historia wersji)
 - **v4.0 (12.2026)** – **168 sytuacji**, **84 znaki wektorowe**, **92 hasła w Kompendium**: nowa grafika 2.5D (zakręty rzeki, skały, pomosty z łodziami, kompas i szperacz), bieg `WSTECZ -5`, 5 sygnałów dźwiękowych, pławy kardynalne na wodzie z nocnym rytmem błysków (`Q`, `Q(3)`, `Q(6)+LFl`, `Q(9)`), niebieskie stożki/światła statków, ostrzeżenia burzowe (40/90 bł./min) oraz wyszukiwarka haseł.
 - **v3.0 (11.2026)** – **128 losowych sytuacji**, znaki kardynalne N/E/S/W w Kompendium i Quizie, Pełny Maraton, mgła i żegluga nocna, zakładka *„Od autora”*, nazwa *Sternik - symulator FPV*.
