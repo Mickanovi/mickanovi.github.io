@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sternik - symulator FPV – Aplikacja szkoleniowa</title>
-  <meta name="description" content="Sternik - symulator FPV – edukacyjny symulator żeglugi śródlądowej na system Android. 168 sytuacji, 84 znaki i sygnały, Kompendium (92 hasła) oraz Quiz.">
+  <meta name="description" content="Sternik - symulator FPV (v4.1.1) – edukacyjny symulator żeglugi śródlądowej na system Android. 168 sytuacji, 84 znaki wektorowe, Kompendium (92 hasła), Quiz, Samouczek, Historia rejsów oraz Generator testów PDF z logo ośrodka.">
   <style>
     :root {
       --bg: #071426;
@@ -174,6 +174,10 @@
       background: var(--cyan);
       color: #071426;
     }
+    .btn-gold {
+      background: var(--gold);
+      color: #071426;
+    }
     .btn-outline {
       border: 1px solid var(--gold);
       color: var(--gold);
@@ -203,13 +207,14 @@
       <h1>Sternik - symulator FPV</h1>
       <p class="subtitle">Aplikacja szkoleniowa dla żeglarzy i motorowodniaków śródlądowych</p>
       <div class="badge-row">
-        <span class="badge">Wersja 4.0 • Android</span>
+        <span class="badge">Wersja 4.1.1 • Android 8.0+</span>
         <span class="badge">Autor: Michał P. Dudek</span>
-        <span class="badge">100% Offline • Bez reklam</span>
+        <span class="badge">Offline • Bez reklam</span>
       </div>
       <div class="actions">
-        <a class="btn btn-primary" href="polityka-prywatnosci.html">Polityka prywatności</a>
-        <a class="btn btn-outline" href="historia-wersji.html">Historia wersji (1.0–4.0)</a>
+        <a class="btn btn-gold" href="https://play.google.com/store/apps/details?id=pl.michaldudek.sternikfpv" target="_blank" rel="noopener">Google Play</a>
+        <a class="btn btn-primary" href="historia-wersji.html">Historia wersji (1.0–4.1.1)</a>
+        <a class="btn btn-outline" href="polityka-prywatnosci.html">Polityka prywatności</a>
         <a class="btn btn-outline" href="#kontakt">Kontakt i wsparcie</a>
       </div>
     </section>
@@ -228,8 +233,8 @@
         <span class="stat-label">hasła w Kompendium</span>
       </div>
       <div class="stat-box">
-        <span class="stat-num">Noc / Mgła</span>
-        <span class="stat-label">światła, błyski i syrena</span>
+        <span class="stat-num">75 pytań</span>
+        <span class="stat-label">testy PDF dla instruktorów</span>
       </div>
     </section>
 
@@ -278,15 +283,15 @@
     <div class="grid">
       <div class="card">
         <h2>Symulator FPV z dziobu łodzi</h2>
-        <p>Steruj małym statkiem o napędzie mechanicznym w widoku pierwszej perspektywy z obrotowym kompasem kursowym na dziobie, manetką 5-biegową (w tym <strong>WSTECZ -5</strong>), sterem, 5 sygnałami dźwiękowymi (<code>•</code>, <code>••</code>, <code>•••</code>, <code>—</code>, <code>•••••</code>) i kołem ratunkowym. Pływaj w górę i w dół zakręcającej rzeki w dzień, we mgle oraz w nocy ze szperaczem dziobowym.</p>
+        <p>Steruj małym statkiem o napędzie mechanicznym w widoku pierwszej perspektywy z obrotowym kompasem kursowym na dziobie, manetką 5-biegową (w tym <strong>WSTECZ -5</strong>), przyciskami burtowymi oraz <strong>sterowaniem dotykowym bezpośrednio na wodzie</strong>. Masz do dyspozycji 5 sygnałów dźwiękowych (<code>•</code>, <code>••</code>, <code>•••</code>, <code>—</code>, <code>•••••</code> z kontrolą nadużyć § 4.03 ust. 1), przycisk <strong>PAUZA</strong> (z czytelnym zadaniem), potwierdzenie wyjścia do Menu oraz ikonę koła ratunkowego.</p>
       </div>
       <div class="card">
-        <h2>Tryby nauki, maratonu i quizu</h2>
+        <h2>Tryby nauki, Ekspert, Historia i Samouczek</h2>
         <ul>
-          <li><strong>Rejs szkoleniowy (losowe 20 ze 168)</strong> i <strong>Rejs egzaminacyjny</strong> – po każdym manewrze pełne uzasadnienie z podstawą prawną.</li>
-          <li><strong>Pełny Maraton (wszystkie 168 losowo)</strong> oraz lista z filtrami kategorii i <strong>wyszukiwarką haseł</strong>.</li>
-          <li><strong>Nawigacja kardynalna i sygnalizacja statków</strong> – pławy N/E/S/W z rzeczywistym nocnym rytmem błysków (Q, Q(3), Q(6)+LFl, Q(9)), niebieskie stożki towarów niebezpiecznych, ostrzeżenia burzowe 40/90 bł./min.</li>
-          <li><strong>Quiz (15 pytań) i Kompendium (92 hasła)</strong> – przegląd znaków A–E, granic szlaku oraz świateł statków.</li>
+          <li><strong>Rejs szkoleniowy (losowe 20 ze 168)</strong>, <strong>Rejs egzaminacyjny</strong>, <strong>Pełny Maraton (168)</strong> oraz <strong>Powtórka błędów</strong>.</li>
+          <li><strong>Pasek postępu nauki (X / 168)</strong>, <strong>Historia rejsów</strong> z możliwością ponownego przećwiczenia pojedynczych sytuacji oraz filtr <strong>„Tylko błędy”</strong> w Podsumowaniu.</li>
+          <li><strong>Poziom Ekspert</strong> (ukrywa opisy i podpowiedzi na ekranie) oraz wbudowany <strong>Samouczek</strong> sterowania i przepisów.</li>
+          <li><strong>Quiz (15 pytań) i Kompendium (92 hasła)</strong> z wyszukiwarką i klikalną <strong>Podstawą prawną</strong> (pełne wyciągi przepisów).</li>
         </ul>
       </div>
     </div>
@@ -294,27 +299,29 @@
       <h2 style="color: #ffca28;">Dla instruktorów i ośrodków szkoleniowych – Generator Testów PDF</h2>
       <p style="margin-bottom: 10px;">Aplikacja posiada wbudowany generator papierowych arkuszy A4 z <strong>75 unikalnych, losowo wybranych pytań</strong> (pełny zestaw znaki + przepisy lub 75 samych znaków i sygnałów):</p>
       <ul>
-        <li><strong>Personalizacja nagłówka:</strong> wpisz nazwę swojego ośrodka szkoleniowego lub klubu, a wydrukuje się na górze arkusza.</li>
+        <li><strong>Personalizacja nazwy i logo ośrodka:</strong> wpisz nazwę swojego ośrodka lub klubu oraz dodaj własne <strong>logo z pliku graficznego (PNG / JPG)</strong> — zostaną wydrukowane w nagłówku testu i na kluczu odpowiedzi oraz zapamiętane pomiędzy uruchomieniami.</li>
         <li><strong>Dwa tryby wydruku:</strong> <em>Egzamin próbny</em> (z kodem QR do aplikacji dla kursantów) oraz czysty <em>Egzamin teoretyczny na patent sternika motorowodnego</em> (bez kodu QR i nazwy aplikacji w stopce).</li>
         <li><strong>Klucz odpowiedzi:</strong> opcjonalna ostatnia strona z tabelą poprawnych odpowiedzi i podstawami prawnymi do szybkiego sprawdzania prac.</li>
       </ul>
     </div>
     <div class="card" style="margin-bottom: 24px;">
       <h2>Podstawa prawna symulacji</h2>
-      <p>Wszystkie manewry, znaki, sygnały dźwiękowe, światła oraz zasady pierwszeństwa opracowano na podstawie obowiązujących polskich przepisów: <strong>Ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej</strong> oraz <strong>Rozporządzenia Ministra Infrastruktury z dnia 28 kwietnia 2003 r.</strong> w sprawie przepisów żeglugowych na śródlądowych drogach wodnych (wraz z Załącznikami nr 3, 4, 6, 7 i 8).</p>
+      <p>Wszystkie manewry, znaki, sygnały dźwiękowe, światła oraz zasady pierwszeństwa opracowano na podstawie obowiązujących polskich przepisów: <strong>Ustawy z dnia 21 grudnia 2000 r. o żegludze śródlądowej</strong> oraz <strong>Rozporządzenia Ministra Infrastruktury z dnia 28 kwietnia 2003 r.</strong> w sprawie przepisów żeglugowych na śródlądowych drogach wodnych (wraz z Załącznikami nr 3, 4, 6, 7 i 8). W wersji 4.1+ każda ramka <em>„Podstawa prawna”</em> jest klikalna i wyświetla treść odpowiednich artykułów oraz paragrafów bezpośrednio w aplikacji.</p>
     </div>
 
     <div class="card" id="kontakt">
       <h2>O autorze i wsparcie techniczne</h2>
-      <p>Aplikacja powstała z pasji do wody, żeglugi śródlądowej oraz muzyki żeglarskiej — w zakładce <em>Od autora</em> wewnątrz aplikacji możesz również przejść do autorskiej szanty żeglarskiej w serwisie YouTube.</p>
+      <p>Aplikacja „Sternik – symulator FPV” powstała z pasji do wody, żeglugi śródlądowej i muzyki żeglarskiej — w zakładce <em>Od autora</em> oraz poniżej możesz posłuchać mojej autorskiej szanty żeglarskiej w serwisie YouTube.</p>
       <p style="margin-top: 10px;"><strong>Autor / Wydawca:</strong> Michał P. Dudek<br>
-      <strong>E-mail wsparcia:</strong> <a href="mailto:sternikfpv@gmail.com" style="color: #29b6f6;">sternikfpv@gmail.com</a></p>
+      <strong>E-mail wsparcia:</strong> <a href="mailto:sternikfpv@gmail.com" style="color: #29b6f6;">sternikfpv@gmail.com</a><br>
+      <strong>Autorska szanta na YouTube:</strong> <a href="https://youtu.be/NsyXwyhMdB4?si=mu33aYmPPiIKSrBQ" target="_blank" rel="noopener" style="color: #ffca28;">Posłuchaj szanty żeglarskiej</a></p>
     </div>
 
     <footer>
-      <p>&copy; 2026 Michał P. Dudek – Sternik - symulator FPV (Aplikacja szkoleniowa)</p>
+      <p>&copy; 2026 Michał P. Dudek – Sternik - symulator FPV (Wersja 4.1.1)</p>
       <p style="margin-top: 6px;">
-        <a href="polityka-prywatnosci.html">Polityka prywatności (Privacy Policy)</a>
+        <a href="polityka-prywatnosci.html">Polityka prywatności (Privacy Policy)</a> &nbsp;•&nbsp;
+        <a href="historia-wersji.html">Historia wersji</a>
       </p>
     </footer>
   </div>
